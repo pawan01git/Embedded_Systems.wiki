@@ -5,7 +5,7 @@ In this repository, some projects which run on Cortex M4 microcontroller (tm4c12
 ### Heart Pacemaker
 ### Functional Debugging by dumping data in an array
 ### Finite State Machine based Traffic Light Controller
-### ### Square Wave Generator
+### Square Wave Generator
 ### Piano
 ### Distance Measurements
 
