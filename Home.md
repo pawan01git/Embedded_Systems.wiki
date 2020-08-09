@@ -1,5 +1,4 @@
-![](https://aptivosolutions.com/wp-content/uploads/2018/10/embedd.jpg)
-
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 #  Welcome to the Embedded_Systems Projects
 In this repository, some projects which run on Cortex M4 microcontroller (tm4c123gh6pm) based Texas Instruments development board TM4c123gxl have been placed. These projects have been created using IDE Keil micro vision version 4.0. These projects have been tested on the same development board as mentioned above.
 ## Projects
